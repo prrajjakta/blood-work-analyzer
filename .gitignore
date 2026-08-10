@@ -1,0 +1,26 @@
+# --- Secrets: never commit these ---
+.env
+*.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# --- Virtual environments ---
+.venv
+venv/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- macOS junk ---
+.DS_Store
+
+# --- Not my own work: tutor-provided reference files ---
+coach's notes/
