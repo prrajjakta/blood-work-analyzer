@@ -21,6 +21,3 @@ venv/
 
 # --- macOS junk ---
 .DS_Store
-
-# --- Not my own work: tutor-provided reference files ---
-coach's notes/
